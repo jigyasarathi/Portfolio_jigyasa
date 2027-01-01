@@ -1,41 +1,55 @@
 # ✨ Jigyasa Rathi | Developer Portfolio
 
-\<p align="center">   \<strong>Building thoughtful digital experiences with code, creativity, and AI.\</strong> \</p>
 
-\<p align="center">   \<a href="[https://portfolio-jigyasa.vercel.app](https://portfolio-jigyasa.vercel.app)">🌐 Live Portfolio\</a> •   \<a href="[https://github.com/jigyasarathi](https://github.com/jigyasarathi)">GitHub\</a> •   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">LinkedIn\</a> \</p>
+
+### Building thoughtful digital experiences with code, creativity, and AI.
+
+[🌐 Live Portfolio](https://portfolio-jigyasa.vercel.app) • [GitHub](https://github.com/jigyasarathi) • [LinkedIn](https://www.linkedin.com/in/jigyasa-rathi/)
+
+
+
+
+
+
+
 
 ---
 
-## 👩‍💻 About
+## 👩‍💻 About Me
 
-Welcome to my personal developer portfolio!
+I'm **Jigyasa Rathi**, a third-year Information Technology engineering student at Don Bosco Institute of Technology, Mumbai.
 
-I'm **Jigyasa Rathi**, a third-year Information Technology engineering student at Don Bosco Institute of Technology, Mumbai, interested in full-stack development, artificial intelligence, and building technology-driven solutions.
+I'm passionate about full-stack development, artificial intelligence, and building technology-driven solutions that solve real-world problems.
 
-This portfolio brings together my projects, technical skills, experience, and journey as a developer in an interactive digital experience.
+This portfolio showcases my projects, technical skills, professional experience, and journey as a developer through an interactive digital experience.
 
-## 🚀 Highlights
+## 🚀 Features
 
-- **Interactive Hero Section:** Animated introduction with a distinctive portrait presentation.
-- **3D Portrait Experience:** A cutout-style profile image with layered visual effects.
-- **Interactive Background:** Dynamic cursor-responsive wave animations.
-- **Projects Showcase:** Explore my development projects and technical implementations.
-- **Technical Skills:** A structured overview of my programming languages, frameworks, and tools.
-- **Experience:** Highlights of my professional and internship experience.
-- **Resume Access:** View and download my resume.
-- **Interactive Assistant:** A portfolio-integrated chat interface.
-- **Responsive Design:** Designed to provide a consistent experience across screen sizes.
-- **Smooth Animations:** Motion and interactive effects throughout the interface.
+- **Interactive Hero Section:** Animated introduction and personal profile.
+- **3D Portrait:** Cutout-style profile image with layered visual effects.
+- **Dynamic Background:** Cursor-responsive wave animations.
+- **Projects Showcase:** Explore my development projects and implementations.
+- **Technical Skills:** Overview of programming languages, frameworks, and tools.
+- **Experience:** Professional experience and internship highlights.
+- **Resume:** Integrated resume viewing and downloading.
+- **AI Assistant:** Interactive portfolio chat interface.
+- **Responsive Design:** Optimized for desktop and mobile screens.
+- **Smooth Animations:** Interactive transitions and motion effects.
 
 ## 🛠️ Tech Stack
 
-| Category        | Technologies                      |
-| --------------- | --------------------------------- |
-| Frontend        | React.js, HTML5, CSS3, JavaScript |
-| Build Tool      | Vite                              |
-| Styling         | CSS                               |
-| Version Control | Git, GitHub                       |
-| Deployment      | Vercel                            |
+\<div align="center">
+
+|  Technology  | Purpose                       |
+| :----------: | :---------------------------- |
+|   React.js   | Frontend development          |
+|  JavaScript  | Application logic             |
+| HTML5 & CSS3 | Structure and styling         |
+|     Vite     | Development and build tooling |
+| Git & GitHub | Version control               |
+|    Vercel    | Deployment and hosting        |
+
+\</div>
 
 ## 📂 Project Structure
 
@@ -66,13 +80,14 @@ ginny-portfolio/
 │
 ├── index.html
 ├── package.json
+├── package-lock.json
 ├── vite.config.js
 └── README.md
 ```
 
-## ⚙️ Run Locally
+## 💻 Getting Started
 
-Want to explore or run the portfolio locally?
+To run this project locally:
 
 **1. Clone the repository**
 
@@ -104,29 +119,29 @@ npm run dev
 http://localhost:5173
 ```
 
-## 🌐 Deployment
+## 🌐 Live Deployment
 
-This portfolio is deployed using **Vercel**.
 
-Every update pushed to the connected GitHub production branch can automatically trigger a new deployment.
 
-🔗 **Live Website:** [https://portfolio-jigyasa.vercel.app](https://portfolio-jigyasa.vercel.app)
+**Explore the live portfolio**
+
+
+
+[https://portfolio-jigyasa.vercel.app](https://portfolio-jigyasa.vercel.app)
+
+\</div>
+
+The application is hosted on Vercel and connected to GitHub for automatic production deployments.
 
 ## 📬 Connect With Me
 
-I'm interested in connecting with developers, collaborating on meaningful projects, and exploring opportunities in software engineering and AI.
 
-- **GitHub:** [https://github.com/jigyasarathi](https://github.com/jigyasarathi)
-- **Portfolio:** [https://portfolio-jigyasa.vercel.app](https://portfolio-jigyasa.vercel.app)
-- **LinkedIn:** [Add your LinkedIn profile URL]
-- **Email:** [Add your professional email]
 
 ---
 
-\<p align="center">
-&#x20; Designed and developed with ❤️ by \<strong>Jigyasa Rathi\</strong>
-\</p>
 
-\<p align="center">
-&#x20; \<i>Always learning. Always building. Always improving.\</i>
-\</p>
+
+### ✨ Always Learning. Always Building. Always Improving.
+
+**Designed & Developed by Jigyasa Rathi**
+
