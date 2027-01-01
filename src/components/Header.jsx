@@ -17,7 +17,7 @@ export default function Header({view,onTheme,closeChat}){
   useEffect(()=>{
     reset();document.fonts?.ready.then(reset);addEventListener('resize',reset);return()=>removeEventListener('resize',reset);
   },[view]);
-  return <header className={scrolled?'scrolled':''}><div className="w"><b><a href="#home">Ginny Rathi</a></b>
+  return <header className={scrolled?'scrolled':''}><div className="w"><b><a href="#home">Jigyasa Rathi</a></b>
     <nav ref={nav} className={shut?'shut':''} onPointerLeave={reset} onBlur={e=>{if(!nav.current?.contains(e.relatedTarget))reset()}}>{LINKS.map(([id,t])=><a key={id} href={'#'+id} className={view===id?'on':''} aria-current={view===id?'page':undefined} onPointerEnter={e=>moveTo(e.currentTarget)} onFocus={e=>moveTo(e.currentTarget)} onClick={()=>setShut(mobile())}>{t}</a>)}<i id="ind" style={ind}/></nav>
     <button className="icon" id="theme" aria-label="Toggle dark mode" onClick={onTheme}><Sun/></button>
     <button className="icon" id="menu" aria-label="Menu" aria-expanded={!shut} onClick={()=>setShut(!shut)}><Menu/></button></div></header>;

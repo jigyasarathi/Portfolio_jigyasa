@@ -1,4 +1,4 @@
-# Ginny Rathi portfolio (React + Vite)
+# Jigyasa Rathi portfolio (React + Vite)
 
     npm install
     npm run dev

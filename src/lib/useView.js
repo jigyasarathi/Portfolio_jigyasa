@@ -8,7 +8,7 @@ export function useView(){
   useLayoutEffect(()=>{const on=()=>setView(read());addEventListener('hashchange',on);return()=>removeEventListener('hashchange',on)},[]);
   useLayoutEffect(()=>{
     scrollTo({top:0,behavior:'instant'});
-    document.title=(VIEWS[view]?VIEWS[view]+' | ':'')+'Jigyasa “Ginny” Rathi';
+    document.title=(VIEWS[view]?VIEWS[view]+' | ':'')+'Jigyasa Rathi';
   },[view]);
   return view;
 }

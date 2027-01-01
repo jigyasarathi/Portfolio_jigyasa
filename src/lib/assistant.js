@@ -55,8 +55,8 @@ const named=P.some(p=>t.includes(p.n.toLowerCase())&&p.n!=='Oracle')||/open civi
 const pointing=ctx.list.length&&/\b(it|its|that|those|these|them|one|ones|first|second|third|last)\b|demo|repo|\blink|the code/.test(t);
 if(!named&&!pointing){const k=KB.find(x=>x[0].test(t));
 if(k){last=k;ctx={list:[],topic:''};return say(k[1])+(k[2]?sug(['Tell me more']):skills())}
-if(/project|built|portfolio/.test(t)){last=null;ctx={list:P,topic:'projects'};return say('Here are Ginny’s projects.')+cards()+sug(['Tell me about the first one','Which of those use Python?'])}}
-if(/^(hi|hello|hey)\b/.test(t))return say('Hi! Ask me about Ginny’s projects, skills or experience—or throw me an unexpected question.');
+if(/project|built|portfolio/.test(t)){last=null;ctx={list:P,topic:'projects'};return say('Here are Jigyasa’s projects.')+cards()+sug(['Tell me about the first one','Which of those use Python?'])}}
+if(/^(hi|hello|hey)\b/.test(t))return say('Hi! Ask me about Jigyasa’s projects, skills or experience—or throw me an unexpected question.');
 const f=followUp(q);if(f){last=null;return f}
 const m=find(q);if(m.length){last=null;return projectReply(m,m.length>1?'Here are the matching projects.':'Here is '+name(m[0])+'.')}
 const w=wittyReply(q);setRedirectContext(w.target);return say(w.text)+sug(w.chips)}
