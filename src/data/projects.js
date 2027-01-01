@@ -1,0 +1,30 @@
+export const CURATED=[
+{n:'SENTINEL',repo:'vimla01/sentinel',by:'vimla01',k:'kubernetes self-healing',demo:'https://drive.google.com/file/d/1xjMnPHeJignwjidUpgg0d4y_vJMdk4V-/view?usp=sharing',dl:'Demo video',
+d:'A self-healing infrastructure platform that predicts failures, diagnoses incidents with a local LLM and remediates them, with human approval for risky actions.',
+t:['Python','Kubernetes','Prometheus','Loki','Ollama','ArgoCD','Terraform'],
+
+flow:['Watch metrics with Prometheus','Flag likely failures early','Gather Loki logs and deploy history','Diagnose with Ollama, grounded in runbooks','Auto-fix known-safe cases, route risky ones to a human'],notes:[]},
+{n:'Oracle',repo:'jigyasarathi/Oracle',d:'Multi-agent data analyst on Google Cloud: ask a business question in plain language, and a critic agent checks the draft answer for unsupported claims. Currently a baseline scaffold.',
+t:['Python','Google ADK','Gemini','BigQuery','FastAPI','Cloud Run','Terraform'],
+flow:['FastAPI receives the question','Analyst agent routes it','SQL agent (BigQuery) and/or document RAG agent','Critic agent reviews and rates confidence'],
+notes:['SQL is limited to a single SELECT, with a dry run and a cost cap','Document answers must cite the retrieved passages','Tracks tokens, latency and cost per request']},
+{n:'Open Civic',repo:'jigyasarathi/OpenCivicComplaintPortal',k:'civic complaint portal civiclink',d:'A civic complaint portal (CivicLink) with separate flows for citizens, admins and vendors, and a public dashboard.',
+t:['Java 17','Spring Boot','Thymeleaf','Spring Data JPA','MySQL','Leaflet','Tailwind CSS'],
+flow:['Citizen files a complaint with category, photo and location','Admin approves, rejects or assigns it','Assigned vendor accepts the work','Public dashboard shows complaints'],
+notes:['Complaints store latitude and longitude for maps','Server-rendered pages with a JPA data layer']},
+{n:'Mini C',repo:'jigyasarathi/Mini-C-Compiler',k:'compiler parser',d:'A parser for a subset of C, built with Flex and Bison, that translates programs into Three Address Code.',
+t:['Flex','Bison','C','Yacc'],flow:['Mini C source','Lexical analysis with Flex','Parsing with Bison','Three Address Code output'],
+notes:['Handles variable declarations, assignments and arithmetic expressions']},
+{n:'YOLO Vehicle Detection',repo:'jigyasarathi/Vehicle-Detection-using-YoloV7',k:'yolov7',d:'Vehicle detection in images and video using YOLOv7, fine-tuned on a custom vehicle dataset from Kaggle.',
+t:['Python','YOLOv7'],flow:['Kaggle vehicle dataset','Fine-tune YOLOv7','Detect vehicles in images or video'],
+notes:['Configured classes include car, bus, truck, van, motorbike and three-wheeler','The README lists ONNX, TensorRT and CoreML as export targets']}];
+export const EXTRA=[
+{n:'Streakly',repo:'Shrutika009/streakly',by:'Shrutika009',k:'habit tracker',d:'A habit tracker with current and longest streaks, built on the MERN stack.',t:['MongoDB','Express','React','Node.js'],
+flow:[],notes:[]},
+{n:'SolDare',repo:'AVENGERSTHE2102/Shinchan_Dev3Pack',by:'AVENGERSTHE2102',k:'shinchan solana dare',d:'A decentralised social challenge platform on Solana, where users create dares, lock rewards and submit proof.',t:['Solana'],
+flow:[],notes:[]},
+{n:'Civic Complaint Mini Project',repo:'RutvijKimmatkar/MiniProject',by:'RutvijKimmatkar',k:'civic complaint',d:'Web pages for a civic complaint portal, covering registration, complaint submission and vendor views.',t:['HTML'],
+flow:[],notes:[]},
+{n:'She Can Foundation',repo:'jigyasarathi/she-can-foundation',demo:'https://she-can-foundation-jigyasa2.vercel.app',d:'A web project with a live deployment.',t:['JavaScript'],flow:[],notes:[]},
+{n:'Student Enrollment Form',repo:'jigyasarathi/Student_JPDB',k:'jpdb',d:'A responsive web form to add and search student records, using JsonPowerDB.',t:['HTML','CSS','Bootstrap','JavaScript','jQuery','JsonPowerDB'],flow:[],notes:[]},
+{n:'Weather App',repo:'jigyasarathi/WeatherApp',d:'A weather application built with React and Vite.',t:['React','Vite','JavaScript'],flow:[],notes:[]}];
