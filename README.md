@@ -13,7 +13,7 @@ A personal portfolio with an interactive die-cut portrait, animated hero, curate
 
 ## Tech stack
 
-React, Vite, Motion, plain CSS, selected [React Bits](https://reactbits.dev) components, Vercel Functions and the Gemini API.
+React, Vite, Motion, plain CSS, Vercel Functions and the Gemini API.
 
 ## Getting started
 
