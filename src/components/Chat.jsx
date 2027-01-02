@@ -1,5 +1,6 @@
 import {useEffect,useRef,useState} from 'react';
 import {reply} from '../lib/assistant.js';
+import {askAI} from '../lib/ai.js';
 import {ready} from './Projects.jsx';
 import {Minus,Close} from './Icons.jsx';
 const CHIPS=[['Introduce Jigyasa','Introduce Jigyasa'],['Explore Projects','Explore Projects'],['Technical Skills','Technical Skills'],['Internship Experience','Internship Experience']];
@@ -11,8 +12,11 @@ export default function Chat({open,setOpen}){
   async function ask(text){
     const id=++seq.current;setSent(id);setOut(true);await wait(200);if(id!==seq.current)return;
     setOut(false);setEx({id,q:text});log.current.scrollTop=0;
-    await Promise.all([wait(620),ready]);if(id!==seq.current)return;
-    const html=reply(text);history.current.push({q:text,html});setEx({id,q:text,html});
+    const past=history.current.slice(-4).flatMap(h=>[{role:'user',text:h.q},{role:'model',text:h.a}]);
+    const [ai]=await Promise.all([askAI([...past,{role:'user',text}]),wait(620),ready]);if(id!==seq.current)return;
+    const html=ai?ai.html:reply(text);
+    const a=ai?ai.text:html.replace(/<[^>]+>/g,' ').slice(0,500);
+    history.current.push({q:text,a});setEx({id,q:text,html});
   }
   const wide=/class="(pg|sg)"/.test(ex.html||'');
   const hasText=!!q.trim();
