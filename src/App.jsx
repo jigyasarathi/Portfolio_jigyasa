@@ -28,9 +28,9 @@ export default function App(){
   return <>
     {intro&&<Splash onDone={endIntro}/>}
     <div id="glow" aria-hidden="true"/><canvas id="fx" aria-hidden="true"/>
-    <Header view={view} onTheme={toggle} closeChat={()=>setChat(false)}/>
-    {Page?<><main className="w page" key={view}><Page/></main><footer className="w">Jigyasa “Ginny” Rathi</footer></>
-      :<main className="w home"><Hero onAsk={()=>setChat(true)}/><Introduce/><FindMe/></main>}
+    <Header view={view} theme={theme} onTheme={toggle} closeChat={()=>setChat(false)}/>
+    {Page?<><main className="w page" key={view}><Page/></main><footer className="w">Jigyasa Rathi</footer></>
+      :<main className="w home"><Hero done={!intro} onAsk={()=>setChat(true)}/><Introduce/><FindMe/></main>}
     <Chat open={chat} setOpen={setChat}/>
   </>;
 }
